@@ -1,0 +1,6 @@
+{
+  "name": "Shark AI",
+  "description": "Multi-model ocean-grade intelligence terminal powered by the cognitive flows of ChatGPT, Claude, Gemini, Grok, and Llama with active reality-grounding and error-proofing layers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
